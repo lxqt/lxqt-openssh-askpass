@@ -6,12 +6,12 @@
     <message>
         <location filename="../src/mainwindow.ui" line="14"/>
         <source>OpenSSH Authentication Passphrase request</source>
-        <translation>OpenSSH аутентификациясының кілттік фразасын сұрау</translation>
+        <translation>OpenSSH аутентификациясына арналған парольдік фразаны сұрау</translation>
     </message>
     <message>
         <location filename="../src/mainwindow.ui" line="20"/>
         <source>Enter your SSH passphrase for request:</source>
-        <translation>Сұраным үшін SSH кілттік фразаңызды енгізіңіз:</translation>
+        <translation>Сұрау үшін SSH парольдік фразасын енгізіңіз:</translation>
     </message>
 </context>
 <context>
@@ -19,7 +19,7 @@
     <message>
         <location filename="../src/main.cpp" line="49"/>
         <source>unknown request</source>
-        <translation>белгісіз сұраным</translation>
+        <translation>белгісіз сұрау</translation>
     </message>
 </context>
 </TS>
